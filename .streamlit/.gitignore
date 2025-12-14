@@ -1,0 +1,4 @@
+# Streamlit cache and session state
+*.cache
+*.pyc
+__pycache__/

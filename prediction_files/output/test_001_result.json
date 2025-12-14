@@ -1,0 +1,34 @@
+{
+  "sample_id": "test_001",
+  "timestamp": "2025-12-14T17:31:27.576119",
+  "status": "SUCCESS",
+  "coordinates": {
+    "latitude": 28.6139,
+    "longitude": 77.209
+  },
+  "solar_detection": {
+    "has_solar": false,
+    "confidence_score": 0.15
+  },
+  "pv_area": {
+    "area_m2": 0.0,
+    "area_sqft": 0.0,
+    "largest_panel_area_m2": 0.0,
+    "num_detections": 0
+  },
+  "buffer_radius_sqft": 2400,
+  "qc_status": "NOT_VERIFIABLE",
+  "qc_score": 0.667,
+  "qc_flags": [
+    "LOW_CONFIDENCE"
+  ],
+  "warnings": [
+    "Low confidence score: 0.150"
+  ],
+  "image_metadata": {
+    "image_path": "C:\\Users\\sande\\Desktop\\surya-verify-ai\\prediction_files\\images\\rooftop_28.613900_77.209000_2400sqft_test.png",
+    "width": 1024,
+    "height": 1024
+  },
+  "bounding_boxes": []
+}
